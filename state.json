@@ -83,16 +83,14 @@
     20,
     8,
     15,
-    47
+    47,
+    18,
+    7,
+    14
   ],
-  "lastMemberCheck": "2026-11-29T22:54:12.541Z",
+  "lastMemberCheck": "2026-11-29T23:33:02.108Z",
   "memeDate": "2026-11-10",
   "recentYt": [
-    {
-      "name": "Miami Cinematics",
-      "title": "Short 4 BetweenTwoCars #gta6 #gta",
-      "at": 1795389863337
-    },
     {
       "name": "Miami Cinematics",
       "title": "GTA 6 NEW SECRET HIDDEN EASTEREGG & Trophy 'The Truth Is Out There'",
@@ -203,33 +201,32 @@
   "lastMilestone": 0,
   "outbox": [],
   "memeDay": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "memes": [
+      {
+        "template": "buzz",
+        "text": [
+          "Neon lights",
+          "Neon lights everywhere"
+        ]
+      },
       {
         "template": "gru",
         "text": [
-          "Buy a fast car in Vice City",
-          "Tune it to the max",
-          "Show it to the crew",
-          "Crash it on the first corner"
+          "Wait for GTA 6 since 2013",
+          "Get a new console for it",
+          "Clear the whole weekend",
+          "Fall asleep in the loading screen"
         ]
       },
       {
         "template": "rollsafe",
         "text": [
-          "Can't miss the mission",
-          "If you never start the mission"
-        ]
-      },
-      {
-        "template": "db",
-        "text": [
-          "A random side activity",
-          "Me",
-          "The actual mission"
+          "Can't lose your car",
+          "If you never leave the garage"
         ]
       }
     ],
-    "posted": 3
+    "posted": 0
   }
 }
