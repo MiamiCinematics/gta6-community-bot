@@ -90,7 +90,7 @@
     7,
     14
   ],
-  "lastMemberCheck": "2026-11-30T08:09:57.337Z",
+  "lastMemberCheck": "2026-11-30T09:36:16.393Z",
   "memeDate": "2026-11-10",
   "recentYt": [
     {
@@ -161,7 +161,7 @@
   ],
   "pending": [],
   "jobs": {
-    "poll": "2026-11-29",
+    "poll": "2026-11-30",
     "discussion": "2026-11-29",
     "clipCall": "2026-11-27"
   },
@@ -185,7 +185,8 @@
     15,
     11,
     3,
-    14
+    14,
+    1
   ],
   "usedDiscussions": [
     18,
