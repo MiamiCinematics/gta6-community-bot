@@ -21,6 +21,8 @@
       "vK_IL6V17Js"
     ],
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCormlWEZILv5ekwDv3UMDOQ": [
+      "bVCzO-cdLw8",
+      "larS3iWvyFQ",
       "_f89OJOVKdQ",
       "wNF4PIv5XA4",
       "98TXNzvtLTM",
@@ -89,9 +91,12 @@
     47,
     18,
     7,
-    14
+    14,
+    9,
+    34,
+    39
   ],
-  "lastMemberCheck": "2026-11-30T22:47:58.994Z",
+  "lastMemberCheck": "2026-11-30T23:48:59.412Z",
   "memeDate": "2026-11-10",
   "recentYt": [
     {
@@ -163,6 +168,11 @@
       "name": "Miami Cinematics",
       "title": "All 35 WAiNK Curiosities in GTA 6 – Fastest Route (In Order)",
       "at": 1796063966422
+    },
+    {
+      "name": "Miami Cinematics",
+      "title": "Short 1 35 Curiosities #gta6 #leonida #gta #gaming",
+      "at": 1796082538604
     }
   ],
   "pending": [],
@@ -221,32 +231,32 @@
   "lastMilestone": 0,
   "outbox": [],
   "memeDay": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "memes": [
-      {
-        "template": "buzz",
-        "text": [
-          "Neon lights",
-          "Neon lights everywhere"
-        ]
-      },
       {
         "template": "gru",
         "text": [
-          "Wait for GTA 6 since 2013",
-          "Get a new console for it",
-          "Clear the whole weekend",
-          "Fall asleep in the loading screen"
+          "Plan the perfect heist",
+          "Get the whole crew ready",
+          "Everything goes smoothly",
+          "Someone honks the horn by accident"
         ]
       },
       {
-        "template": "rollsafe",
+        "template": "both",
         "text": [
-          "Can't lose your car",
-          "If you never leave the garage"
+          "Lucia or Jason?",
+          "Why not both?"
+        ]
+      },
+      {
+        "template": "success",
+        "text": [
+          "Escaped a 5 star wanted level",
+          "Without a single scratch"
         ]
       }
     ],
-    "posted": 3
+    "posted": 0
   }
 }
