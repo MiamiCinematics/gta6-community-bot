@@ -21,6 +21,8 @@
       "vK_IL6V17Js"
     ],
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCormlWEZILv5ekwDv3UMDOQ": [
+      "Js155iKu2N0",
+      "Ds0ny2kUMto",
       "rVzt43LTWZM",
       "P9cu8DxDuQ4",
       "bVCzO-cdLw8",
@@ -68,8 +70,7 @@
       "CwCHmL6PGsY",
       "kOQP5swCXME",
       "4Rf76u6ebNI",
-      "ZSW07mkJo0w",
-      "P1yGjOm3WKY"
+      "ZSW07mkJo0w"
     ]
   },
   "usedMemes": [
@@ -99,9 +100,12 @@
     39,
     19,
     2,
-    40
+    40,
+    22,
+    28,
+    26
   ],
-  "lastMemberCheck": "2026-12-02T21:39:39.536Z",
+  "lastMemberCheck": "2026-12-02T23:31:32.393Z",
   "memeDate": "2026-11-10",
   "recentYt": [
     {
@@ -173,6 +177,16 @@
       "name": "Miami Cinematics",
       "title": "Never Drive Through Grayson at Night in GTA 6 #shorts  #gta6 #gta #leonida",
       "at": 1796158079822
+    },
+    {
+      "name": "Miami Cinematics",
+      "title": "All 15 No Flusher Tags + 4 Peewees Billboards in GTA 6 – Fastest Route",
+      "at": 1796254291786
+    },
+    {
+      "name": "Miami Cinematics",
+      "title": "Worst Helicopter Landing in GTA 6 History #shorts  #gta6 #gta #leonida",
+      "at": 1796254291786
     }
   ],
   "pending": [],
@@ -210,35 +224,38 @@
     7
   ],
   "lastMilestone": 0,
-  "outbox": [],
+  "outbox": [
+    {
+      "type": "own",
+      "text": "**New from Miami Cinematics on YouTube!**\nWorst Helicopter Landing in GTA 6 History #shorts  #gta6 #gta #leonida\nhttps://www.youtube.com/shorts/Ds0ny2kUMto",
+      "label": "Miami Cinematics - Worst Helicopter Landing in GTA 6 History #shorts  #gta6 #gta #leonida",
+      "at": 1796254291786
+    }
+  ],
   "memeDay": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "memes": [
       {
-        "template": "astronaut",
+        "template": "mordor",
         "text": [
-          "Wait, GTA 6 is set in Florida?",
-          "Always has been",
-          "Vice City",
-          "Since 2002"
+          "One does not simply",
+          "walk past an Ammu-Nation sale"
         ]
       },
       {
-        "template": "drake",
+        "template": "cmm",
         "text": [
-          "Following the mission marker",
-          "Driving around Vice City for three hours first"
+          "Vice City sunsets are the real main character. Change my mind."
         ]
       },
       {
-        "template": "success",
+        "template": "harold",
         "text": [
-          "Survived 13 years of waiting",
-          "Still sane. Mostly."
-        ],
-        "phase": "post"
+          "Says \"just one more mission\"",
+          "It's 4 AM"
+        ]
       }
     ],
-    "posted": 3
+    "posted": 0
   }
 }
