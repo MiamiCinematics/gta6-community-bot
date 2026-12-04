@@ -103,16 +103,14 @@
     40,
     22,
     28,
-    26
+    26,
+    3,
+    46,
+    24
   ],
-  "lastMemberCheck": "2026-12-03T22:19:48.551Z",
+  "lastMemberCheck": "2026-12-04T00:10:52.399Z",
   "memeDate": "2026-11-10",
   "recentYt": [
-    {
-      "name": "Miami Cinematics",
-      "title": "Don't Drink This in GTA 6 #shorts",
-      "at": 1795736050922
-    },
     {
       "name": "Miami Cinematics",
       "title": "They See Me Rollin' in GTA 6 #shorts #gta6 #gta #leonida",
@@ -213,29 +211,31 @@
   "lastMilestone": 0,
   "outbox": [],
   "memeDay": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "memes": [
       {
-        "template": "mordor",
+        "template": "drake",
         "text": [
-          "One does not simply",
-          "walk past an Ammu-Nation sale"
+          "Obeying traffic laws in real life",
+          "Obeying traffic laws in Leonida for exactly 4 seconds"
         ]
       },
       {
-        "template": "cmm",
+        "template": "db",
         "text": [
-          "Vice City sunsets are the real main character. Change my mind."
+          "The new GTA 6 map",
+          "Me",
+          "My unfinished GTA 5 save"
         ]
       },
       {
-        "template": "harold",
+        "template": "aag",
         "text": [
-          "Says \"just one more mission\"",
-          "It's 4 AM"
+          "Who built the Vice City skyline?",
+          "Rockstar"
         ]
       }
     ],
-    "posted": 3
+    "posted": 0
   }
 }
