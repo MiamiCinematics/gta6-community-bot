@@ -78,19 +78,9 @@
     3,
     33
   ],
-  "lastMemberCheck": "2026-12-05T13:49:51.741Z",
+  "lastMemberCheck": "2026-12-05T14:38:15.301Z",
   "memeDate": "2026-11-10",
   "recentYt": [
-    {
-      "name": "Miami Cinematics",
-      "title": "How to NOT Rob A Bank in GTA 6 - Vice OPS",
-      "at": 1795875988489
-    },
-    {
-      "name": "Miami Cinematics",
-      "title": "Commander Neon Lost It During This GTA 6 Heist #shorts #gta6 #gta #grandtheftauto",
-      "at": 1795875988489
-    },
     {
       "name": "Miami Cinematics",
       "title": "She Tried to Jump the Bank Counter in GTA 6 #shorts  #gta #bankrobbery",
@@ -145,7 +135,7 @@
   "pending": [],
   "jobs": {
     "poll": "2026-12-05",
-    "discussion": "2026-12-04",
+    "discussion": "2026-12-05",
     "clipCall": "2026-12-04"
   },
   "usedPolls": [
@@ -179,7 +169,8 @@
   "usedDiscussions": [
     7,
     13,
-    11
+    11,
+    15
   ],
   "lastMilestone": 0,
   "outbox": [],
