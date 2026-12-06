@@ -21,6 +21,7 @@
       "vK_IL6V17Js"
     ],
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCormlWEZILv5ekwDv3UMDOQ": [
+      "dDG4L5xN3DM",
       "OLl13pfltj8",
       "HETxzknqPWM",
       "Bz88wVVgd48",
@@ -69,8 +70,7 @@
       "W85nNeMgeI8",
       "iUSFx0GeXGc",
       "meZ26Jvf0zo",
-      "PgM1h9ASxgQ",
-      "CwCHmL6PGsY"
+      "PgM1h9ASxgQ"
     ]
   },
   "usedMemes": [
@@ -79,9 +79,12 @@
     33,
     34,
     4,
-    6
+    6,
+    18,
+    0,
+    40
   ],
-  "lastMemberCheck": "2026-12-06T22:59:18.834Z",
+  "lastMemberCheck": "2026-12-06T23:39:20.891Z",
   "memeDate": "2026-11-10",
   "recentYt": [
     {
@@ -180,32 +183,31 @@
   "lastMilestone": 0,
   "outbox": [],
   "memeDay": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "memes": [
       {
-        "template": "both",
+        "template": "buzz",
         "text": [
-          "Lucia or Jason?",
-          "Why not both?"
+          "Neon lights",
+          "Neon lights everywhere"
         ]
       },
       {
         "template": "drake",
         "text": [
-          "Sleeping 8 hours",
-          "Sleeping 8 minutes because GTA 6 is out"
-        ],
-        "phase": "post"
+          "Touching grass",
+          "Touching the GTA 6 preload button again"
+        ]
       },
       {
-        "template": "fine",
+        "template": "success",
         "text": [
-          "My weekend plans",
-          "Cancelled for GTA 6"
+          "Survived 13 years of waiting",
+          "Still sane. Mostly."
         ],
         "phase": "post"
       }
     ],
-    "posted": 3
+    "posted": 0
   }
 }
