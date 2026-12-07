@@ -21,6 +21,7 @@
       "vK_IL6V17Js"
     ],
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCormlWEZILv5ekwDv3UMDOQ": [
+      "GmecdFw7yS8",
       "Sjd_HCb6U4M",
       "dDG4L5xN3DM",
       "OLl13pfltj8",
@@ -69,8 +70,7 @@
       "ohKB7SVlC1g",
       "pWmX0sSASlc",
       "W85nNeMgeI8",
-      "iUSFx0GeXGc",
-      "meZ26Jvf0zo"
+      "iUSFx0GeXGc"
     ]
   },
   "usedMemes": [
@@ -82,9 +82,12 @@
     6,
     18,
     0,
-    40
+    40,
+    36,
+    20,
+    2
   ],
-  "lastMemberCheck": "2026-12-07T22:08:18.312Z",
+  "lastMemberCheck": "2026-12-07T23:13:20.010Z",
   "memeDate": "2026-11-10",
   "recentYt": [
     {
@@ -126,6 +129,11 @@
       "name": "Miami Cinematics",
       "title": "GTA 6 – 100 WAiNK Scans in One Route (Fastest Way, In Order)",
       "at": 1796674155817
+    },
+    {
+      "name": "Miami Cinematics",
+      "title": "My GTA 6 Penthouse Elevator Just Stopped Working #shorts  #gta6 #gta #leonida #gaming",
+      "at": 1796685199842
     }
   ],
   "pending": [],
@@ -175,31 +183,30 @@
   "lastMilestone": 0,
   "outbox": [],
   "memeDay": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "memes": [
       {
-        "template": "buzz",
+        "template": "fry",
         "text": [
-          "Neon lights",
-          "Neon lights everywhere"
+          "Not sure if that NPC is real",
+          "Or just better than my real neighbors"
+        ]
+      },
+      {
+        "template": "mordor",
+        "text": [
+          "One does not simply",
+          "drive in Vice City without hitting a palm tree"
         ]
       },
       {
         "template": "drake",
         "text": [
-          "Touching grass",
-          "Touching the GTA 6 preload button again"
+          "Following the mission marker",
+          "Driving around Vice City for three hours first"
         ]
-      },
-      {
-        "template": "success",
-        "text": [
-          "Survived 13 years of waiting",
-          "Still sane. Mostly."
-        ],
-        "phase": "post"
       }
     ],
-    "posted": 3
+    "posted": 0
   }
 }
