@@ -21,6 +21,8 @@
       "vK_IL6V17Js"
     ],
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCormlWEZILv5ekwDv3UMDOQ": [
+      "8dZ3eMcuL1M",
+      "uY8QiJqF76s",
       "GmecdFw7yS8",
       "Sjd_HCb6U4M",
       "dDG4L5xN3DM",
@@ -68,9 +70,7 @@
       "uFwRRPSvoO0",
       "0PbBCKhotbs",
       "ohKB7SVlC1g",
-      "pWmX0sSASlc",
-      "W85nNeMgeI8",
-      "iUSFx0GeXGc"
+      "pWmX0sSASlc"
     ]
   },
   "usedMemes": [
@@ -85,21 +85,14 @@
     40,
     36,
     20,
-    2
+    2,
+    9,
+    44,
+    24
   ],
-  "lastMemberCheck": "2026-12-08T19:55:59.823Z",
+  "lastMemberCheck": "2026-12-09T04:29:55.621Z",
   "memeDate": "2026-11-10",
   "recentYt": [
-    {
-      "name": "Miami Cinematics",
-      "title": "GTA 6 NPCs Are Completely Unhinged (Funny Moments)",
-      "at": 1796158079821
-    },
-    {
-      "name": "Miami Cinematics",
-      "title": "Never Drive Through Grayson at Night in GTA 6 #shorts  #gta6 #gta #leonida",
-      "at": 1796158079822
-    },
     {
       "name": "Miami Cinematics",
       "title": "All 15 No Flusher Tags + 4 Peewees Billboards in GTA 6 – Fastest Route",
@@ -129,6 +122,11 @@
       "name": "Miami Cinematics",
       "title": "My GTA 6 Penthouse Elevator Just Stopped Working #shorts  #gta6 #gta #leonida #gaming",
       "at": 1796685199842
+    },
+    {
+      "name": "Miami Cinematics",
+      "title": "GTA 6 Underwater Is Gorgeous #shorts #gta6 #gta #grandtheftauto #underwater  #leonida",
+      "at": 1796790594790
     }
   ],
   "pending": [],
@@ -152,30 +150,33 @@
   "lastMilestone": 0,
   "outbox": [],
   "memeDay": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "memes": [
       {
-        "template": "fry",
+        "template": "gru",
         "text": [
-          "Not sure if that NPC is real",
-          "Or just better than my real neighbors"
+          "Plan the perfect heist",
+          "Get the whole crew ready",
+          "Everything goes smoothly",
+          "Someone honks the horn by accident"
         ]
       },
       {
-        "template": "mordor",
+        "template": "ds",
         "text": [
-          "One does not simply",
-          "drive in Vice City without hitting a palm tree"
+          "Do the main story",
+          "Drive around doing nothing",
+          "Me in GTA 6"
         ]
       },
       {
-        "template": "drake",
+        "template": "aag",
         "text": [
-          "Following the mission marker",
-          "Driving around Vice City for three hours first"
+          "Who built the Vice City skyline?",
+          "Rockstar"
         ]
       }
     ],
-    "posted": 3
+    "posted": 0
   }
 }
