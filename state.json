@@ -21,6 +21,7 @@
       "vK_IL6V17Js"
     ],
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCormlWEZILv5ekwDv3UMDOQ": [
+      "hLH_yyrAK4c",
       "8dZ3eMcuL1M",
       "uY8QiJqF76s",
       "GmecdFw7yS8",
@@ -69,8 +70,7 @@
       "Tqz_Xz6ckwI",
       "uFwRRPSvoO0",
       "0PbBCKhotbs",
-      "ohKB7SVlC1g",
-      "pWmX0sSASlc"
+      "ohKB7SVlC1g"
     ]
   },
   "usedMemes": [
@@ -91,9 +91,12 @@
     24,
     14,
     8,
-    45
+    45,
+    5,
+    19,
+    17
   ],
-  "lastMemberCheck": "2026-12-10T07:46:43.468Z",
+  "lastMemberCheck": "2026-12-11T00:54:47.749Z",
   "memeDate": "2026-11-10",
   "recentYt": [
     {
@@ -120,6 +123,11 @@
       "name": "Miami Cinematics",
       "title": "GTA 6 Underwater Is Gorgeous #shorts #gta6 #gta #grandtheftauto #underwater  #leonida",
       "at": 1796790594790
+    },
+    {
+      "name": "Miami Cinematics",
+      "title": "GTA 6 – All 100 Basketball Hoops Locations (Fastest Route)",
+      "at": 1796950486960
     }
   ],
   "pending": [],
@@ -143,30 +151,29 @@
   "lastMilestone": 0,
   "outbox": [],
   "memeDay": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "memes": [
       {
-        "template": "rollsafe",
+        "template": "fine",
         "text": [
-          "Can't lose your car",
-          "If you never leave the garage"
+          "Wanted level: 5 stars",
+          "This is fine"
         ]
       },
       {
-        "template": "gru",
+        "template": "astronaut",
         "text": [
-          "Buy a fast car in Vice City",
-          "Tune it to the max",
-          "Show it to the crew",
-          "Crash it on the first corner"
+          "Wait, GTA 6 is set in Florida?",
+          "Always has been",
+          "Vice City",
+          "Since 2002"
         ]
       },
       {
-        "template": "ds",
+        "template": "buzz",
         "text": [
-          "Sleep",
-          "Just one more mission",
-          "Every GTA player at 2 AM"
+          "Florida Man",
+          "Florida Man everywhere"
         ]
       }
     ],
