@@ -21,6 +21,7 @@
       "vK_IL6V17Js"
     ],
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCormlWEZILv5ekwDv3UMDOQ": [
+      "EO1-a-CMdhY",
       "CG3HWA1stPo",
       "_G30aLOvldo",
       "hLH_yyrAK4c",
@@ -69,8 +70,7 @@
       "QXphG5NqcJo",
       "ykajl5du8FQ",
       "LtrpO8hdVPE",
-      "Tqz_Xz6ckwI",
-      "uFwRRPSvoO0"
+      "Tqz_Xz6ckwI"
     ]
   },
   "usedMemes": [
@@ -103,16 +103,14 @@
     22,
     32,
     39,
-    26
+    26,
+    38,
+    25,
+    43
   ],
-  "lastMemberCheck": "2026-12-14T20:31:41.786Z",
+  "lastMemberCheck": "2026-12-15T15:06:37.905Z",
   "memeDate": "2026-11-10",
   "recentYt": [
-    {
-      "name": "Miami Cinematics",
-      "title": "My GTA 6 Penthouse Elevator Just Stopped Working #shorts  #gta6 #gta #leonida #gaming",
-      "at": 1796685199842
-    },
     {
       "name": "Miami Cinematics",
       "title": "GTA 6 Underwater Is Gorgeous #shorts #gta6 #gta #grandtheftauto #underwater  #leonida",
@@ -127,6 +125,11 @@
       "name": "Miami Cinematics",
       "title": "GTA 6 Basketball Hits Different #shorts  #gta6  #gaming",
       "at": 1797062527194
+    },
+    {
+      "name": "Miami Cinematics",
+      "title": "This V12 Sound in GTA 6 Is Unreal #shorts  #gta6",
+      "at": 1797347197014
     }
   ],
   "pending": [],
@@ -150,31 +153,33 @@
   "lastMilestone": 0,
   "outbox": [],
   "memeDay": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "memes": [
       {
-        "template": "panik-kalm-panik",
+        "template": "gb",
         "text": [
-          "Police are behind me",
-          "I found a pay and spray",
-          "It's closed"
-        ]
-      },
-      {
-        "template": "success",
-        "text": [
-          "Escaped a 5 star wanted level",
-          "Without a single scratch"
+          "Watching the trailer",
+          "Watching the trailer frame by frame",
+          "Counting every palm tree",
+          "Mapping Leonida from car reflections"
         ]
       },
       {
         "template": "harold",
         "text": [
-          "Says \"just one more mission\"",
-          "It's 4 AM"
+          "When your friend says GTA 6 is \"just another game\"",
+          "Sure, buddy"
+        ]
+      },
+      {
+        "template": "handshake",
+        "text": [
+          "Vice City 2002 fans",
+          "New GTA fans",
+          "Hyped for Leonida"
         ]
       }
     ],
-    "posted": 1
+    "posted": 0
   }
 }
