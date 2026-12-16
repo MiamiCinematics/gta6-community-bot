@@ -21,6 +21,7 @@
       "vK_IL6V17Js"
     ],
     "https://www.youtube.com/feeds/videos.xml?channel_id=UCormlWEZILv5ekwDv3UMDOQ": [
+      "2lAKXABpxiM",
       "EO1-a-CMdhY",
       "CG3HWA1stPo",
       "_G30aLOvldo",
@@ -69,16 +70,18 @@
       "lockr5UfK5w",
       "QXphG5NqcJo",
       "ykajl5du8FQ",
-      "LtrpO8hdVPE",
-      "Tqz_Xz6ckwI"
+      "LtrpO8hdVPE"
     ]
   },
   "usedMemes": [
     36,
     28,
-    9
+    9,
+    43,
+    22,
+    0
   ],
-  "lastMemberCheck": "2026-12-16T18:10:39.998Z",
+  "lastMemberCheck": "2026-12-16T23:59:48.717Z",
   "memeDate": "2026-11-10",
   "recentYt": [
     {
@@ -95,6 +98,11 @@
       "name": "Miami Cinematics",
       "title": "This V12 Sound in GTA 6 Is Unreal #shorts  #gta6",
       "at": 1797347197014
+    },
+    {
+      "name": "Miami Cinematics",
+      "title": "GTA 6 – All 15 Meditation Spots for the 100% Checklist (Without Jason's Safehouse)",
+      "at": 1797465588091
     }
   ],
   "pending": [],
@@ -118,31 +126,31 @@
   "lastMilestone": 0,
   "outbox": [],
   "memeDay": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "memes": [
       {
-        "template": "fry",
+        "template": "handshake",
         "text": [
-          "Not sure if that NPC is real",
-          "Or just better than my real neighbors"
+          "Vice City 2002 fans",
+          "New GTA fans",
+          "Hyped for Leonida"
         ]
       },
       {
-        "template": "cmm",
+        "template": "mordor",
         "text": [
-          "Vice City sunsets are the real main character. Change my mind."
+          "One does not simply",
+          "walk past an Ammu-Nation sale"
         ]
       },
       {
-        "template": "gru",
+        "template": "drake",
         "text": [
-          "Plan the perfect heist",
-          "Get the whole crew ready",
-          "Everything goes smoothly",
-          "Someone honks the horn by accident"
+          "Touching grass",
+          "Touching the GTA 6 preload button again"
         ]
       }
     ],
-    "posted": 1
+    "posted": 0
   }
 }
