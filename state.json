@@ -79,9 +79,12 @@
     9,
     43,
     22,
-    0
+    0,
+    39,
+    26,
+    41
   ],
-  "lastMemberCheck": "2026-12-17T21:24:35.076Z",
+  "lastMemberCheck": "2026-12-18T00:51:54.789Z",
   "memeDate": "2026-11-10",
   "recentYt": [
     {
@@ -126,31 +129,30 @@
   "lastMilestone": 0,
   "outbox": [],
   "memeDay": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "memes": [
       {
-        "template": "handshake",
+        "template": "success",
         "text": [
-          "Vice City 2002 fans",
-          "New GTA fans",
-          "Hyped for Leonida"
+          "Escaped a 5 star wanted level",
+          "Without a single scratch"
         ]
       },
       {
-        "template": "mordor",
+        "template": "harold",
         "text": [
-          "One does not simply",
-          "walk past an Ammu-Nation sale"
+          "Says \"just one more mission\"",
+          "It's 4 AM"
         ]
       },
       {
-        "template": "drake",
+        "template": "interesting",
         "text": [
-          "Touching grass",
-          "Touching the GTA 6 preload button again"
+          "I don't always drive slow",
+          "But when I do, it's for the sunset photo"
         ]
       }
     ],
-    "posted": 3
+    "posted": 0
   }
 }
