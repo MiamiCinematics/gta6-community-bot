@@ -88,9 +88,12 @@
     2,
     15,
     20,
-    3
+    3,
+    32,
+    45,
+    17
   ],
-  "lastMemberCheck": "2026-12-20T20:43:49.112Z",
+  "lastMemberCheck": "2026-12-20T23:52:14.389Z",
   "memeDate": "2026-11-10",
   "recentYt": [
     {
@@ -126,30 +129,32 @@
   "lastMilestone": 0,
   "outbox": [],
   "memeDay": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "memes": [
       {
-        "template": "rollsafe",
+        "template": "panik-kalm-panik",
         "text": [
-          "Can't miss the mission",
-          "If you never start the mission"
+          "Police are behind me",
+          "I found a pay and spray",
+          "It's closed"
         ]
       },
       {
-        "template": "mordor",
+        "template": "ds",
         "text": [
-          "One does not simply",
-          "drive in Vice City without hitting a palm tree"
+          "Sleep",
+          "Just one more mission",
+          "Every GTA player at 2 AM"
         ]
       },
       {
-        "template": "drake",
+        "template": "buzz",
         "text": [
-          "Obeying traffic laws in real life",
-          "Obeying traffic laws in Leonida for exactly 4 seconds"
+          "Florida Man",
+          "Florida Man everywhere"
         ]
       }
     ],
-    "posted": 3
+    "posted": 0
   }
 }
