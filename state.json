@@ -97,17 +97,14 @@
     25,
     34,
     33,
-    44
+    44,
+    42,
+    4,
+    6
   ],
-  "lastMemberCheck": "2026-12-23T20:48:58.388Z",
+  "lastMemberCheck": "2026-12-24T01:01:55.732Z",
   "memeDate": "2026-11-10",
-  "recentYt": [
-    {
-      "name": "Miami Cinematics",
-      "title": "GTA 6 – All 15 Meditation Spots for the 100% Checklist (Without Jason's Safehouse)",
-      "at": 1797465588091
-    }
-  ],
+  "recentYt": [],
   "pending": [],
   "jobs": {
     "poll": "2026-12-21",
@@ -131,31 +128,33 @@
   "lastMilestone": 0,
   "outbox": [],
   "memeDay": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "memes": [
       {
-        "template": "both",
+        "template": "handshake",
         "text": [
-          "Lucia or Jason?",
-          "Why not both?"
+          "GTA 5 players",
+          "GTA 6 players",
+          "Respecting the Vice City sunset"
         ]
       },
       {
-        "template": "spongebob",
+        "template": "drake",
         "text": [
-          "\"GTA 6 is just a map with cars\"",
-          "\"gTa 6 Is JuSt A mAp WiTh CaRs\""
-        ]
+          "Sleeping 8 hours",
+          "Sleeping 8 minutes because GTA 6 is out"
+        ],
+        "phase": "post"
       },
       {
-        "template": "ds",
+        "template": "fine",
         "text": [
-          "Do the main story",
-          "Drive around doing nothing",
-          "Me in GTA 6"
-        ]
+          "My weekend plans",
+          "Cancelled for GTA 6"
+        ],
+        "phase": "post"
       }
     ],
-    "posted": 2
+    "posted": 0
   }
 }
