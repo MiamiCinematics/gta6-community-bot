@@ -76,9 +76,12 @@
   "usedMemes": [
     5,
     32,
-    41
+    41,
+    35,
+    30,
+    40
   ],
-  "lastMemberCheck": "2026-12-27T21:25:53.194Z",
+  "lastMemberCheck": "2026-12-28T01:27:43.131Z",
   "memeDate": "2026-11-10",
   "recentYt": [],
   "pending": [],
@@ -106,31 +109,31 @@
   "lastMilestone": 0,
   "outbox": [],
   "memeDay": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "memes": [
       {
-        "template": "fine",
+        "template": "both",
         "text": [
-          "Wanted level: 5 stars",
-          "This is fine"
+          "Day drive or night drive?",
+          "Why not both?"
         ]
       },
       {
-        "template": "panik-kalm-panik",
+        "template": "stonks",
         "text": [
-          "Police are behind me",
-          "I found a pay and spray",
-          "It's closed"
+          "Steal a car worth 50K",
+          "Sell it for 5K"
         ]
       },
       {
-        "template": "interesting",
+        "template": "success",
         "text": [
-          "I don't always drive slow",
-          "But when I do, it's for the sunset photo"
-        ]
+          "Survived 13 years of waiting",
+          "Still sane. Mostly."
+        ],
+        "phase": "post"
       }
     ],
-    "posted": 2
+    "posted": 0
   }
 }
